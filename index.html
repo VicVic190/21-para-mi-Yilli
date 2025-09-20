@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para ti 💛 - Flores</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fuente romántica -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- QRCode.js (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Botón QR fija en esquina -->
+    <button id="qrBtn" class="qr-btn" aria-label="Mostrar QR">🔳</button>
+
+    <!-- Botón Carta -->
+    <button id="openLetter" class="letter-btn">💌 Carta</button>
+
+    <!-- Centro con mensaje -->
+    <main class="hero">
+      <div class="card">
+        <h1 class="title">Estas flores digitales acompañan las reales que hice solo para ti</h1>
+        <p class="subtitle">Cada flor y cada corazón es un pedacito de mi corazón 💛🌼</p>
+      </div>
+    </main>
+
+    <!-- Contenedor de animación -->
+    <div id="animLayer" class="anim-layer" aria-hidden="true"></div>
+
+    <!-- Modal QR -->
+    <div id="qrModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close" id="closeQr">✖</button>
+        <h3>Escanea para ver esto en tu celular</h3>
+        <div id="qrcode"></div>
+        <p class="small">Apunta la cámara al código o toca para copiar el enlace.</p>
+        <button id="copyLink" class="btn small">Copiar enlace</button>
+      </div>
+    </div>
+
+    <!-- Modal Carta -->
+    <div id="letterModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close" id="closeLetter">✖</button>
+        <h2 style="font-family: 'Great Vibes', serif; font-size: 2.6rem;">Para mi amor</h2>
+        <div class="letter">
+          <p>Mi amor,</p>
+          <p>Hoy quise sorprenderte y prepararte este pequeño detalle. Hice un ramo de flores amarillas y además me divertí creando esta web solo para ti.</p>
+          <p>Me esforcé mucho: me quemé, me corté y hasta me puyé, pero lo hice con una sonrisa porque todo lo que hago por ti vale la pena. Cada flor y corazón representa lo que siento: cariño, dedicación y amor infinito.</p>
+          <p>Espero que este detalle te alegre el día y cada vez que lo veas recuerdes cuánto te amo.</p>
+          <p>Con todo mi amor,</p>
+          <p><strong>— TU novio que tanto te ama....</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">Hecho con amor para ti 💛</footer>
+
+  </div>
+</body>
+</html>
